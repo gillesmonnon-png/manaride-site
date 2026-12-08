@@ -115,6 +115,7 @@ footer a{color:var(--muted)}
     show(fe); say("Ce lien a expiré ou a déjà servi. Redemande un lien ci-dessous."); return;
   }
   if (q.get('code')) { show(fe); say("Ce lien vient de l'app et ne peut pas être utilisé ici. Redemande un lien ci-dessous."); return; }
+  if (q.get('email')) document.getElementById('em').value = q.get('email');
   show(fe);
 })();
 </script>
