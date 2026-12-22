@@ -60,7 +60,7 @@ footer a{color:var(--muted)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script>
 (async function () {
-  var WATER = ["Wingfoil", "Kitesurf", "Kitefoil", "Windsurf", "Windfoil", "Parawing", "Surf", "Stand up paddle", "Catamaran de sport", "Voile légère", "Wakeboard", "Kayak", "Aviron", "Natation eau libre", "Wingskate"];
+  var WATER = ["Wingfoil", "Kitesurf", "Kitefoil", "Windsurf", "Windfoil", "Parawing", "Surf", "Stand up paddle", "Catamaran de sport", "Voile légère", "Wakeboard", "Kayak", "Aviron", "Natation eau libre"];
   var box = document.getElementById('box');
   function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; }
   function flag(cc) { if (!cc || cc.length !== 2) return ''; return String.fromCodePoint.apply(null, cc.toUpperCase().split('').map(function (c) { return 0x1F1E6 + c.charCodeAt(0) - 65; })); }
